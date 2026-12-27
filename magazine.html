@@ -8,37 +8,44 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap">
 <style>
+html{scroll-behavior:smooth}
 body{margin:0;font-family:'Atkinson Hyperlegible',system-ui,sans-serif;color:#1F1638;background:#E9EDF5}
 p{margin:0}
-a{color:#1769AA}a:hover{color:#5B2A86}
+a{color:#5B2A86}a:hover{color:#A81C5B}
 a:focus-visible{outline:3px solid #5B2A86;outline-offset:3px}
 .bandeau{background:#E6DE48;font-size:14px;font-weight:700;text-align:center;padding:6px 16px}
-.entete{background:#FFFFFF;padding:16px 24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-.entete a.retour{font-weight:700;text-decoration:none;color:#FFFFFF;background:#1F1638;padding:12px 22px;border-radius:999px}
+.entete{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid #D9DCE6}
+.entete .haut{padding:12px 24px;display:flex;gap:12px 24px;align-items:center;justify-content:space-between}
+.entete a.retour{font-weight:700;text-decoration:none;color:#FFFFFF;background:#1F1638;padding:12px 22px;border-radius:999px;white-space:nowrap}
+.entete nav{display:flex;gap:22px;overflow-x:auto;padding:0 24px 10px;font-weight:700;font-size:16px;scrollbar-width:none}
+.entete nav a{color:#1F1638;text-decoration:none;white-space:nowrap;padding:8px 0}
 .intro{max-width:794px;margin:0 auto;padding:36px 20px 8px}
 .intro h1{margin:0 0 8px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(30px,5vw,44px);line-height:1.05}
 .pile{display:flex;flex-direction:column;align-items:center;gap:28px;padding:24px 16px 72px}
-.cadre{width:794px;height:1123px;box-shadow:0 18px 40px rgba(31,22,56,.18);background:#FFFFFF;overflow:hidden}
+.cadre{width:794px;height:1123px;box-shadow:0 18px 40px rgba(31,22,56,.18);background:#FFFFFF;overflow:hidden;scroll-margin-top:130px}
 .feuille{width:794px;height:1123px;transform-origin:top left}
-.feuille h1,.feuille h2{letter-spacing:normal}
 .p1{line-height:normal;font-size:16px}
-.p2{font-size:16px;line-height:1.55}
-.p3,.p4{font-size:15px;line-height:1.5}
-.p3 h2{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;line-height:1.15}
+.p2,.p3{font-size:16px;line-height:1.55}
+.p4,.p5,.p6{font-size:15px;line-height:1.5}
+.p4 h2{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;line-height:1.15}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="bandeau">Maquette de travail · décembre 2026 · magazine non publié</div>
 <header class="entete">
+<div class="haut">
 <div style="display:flex;align-items:center;gap:12px"><svg viewBox="0 0 120 120" width="44" height="44" aria-hidden="true"><ellipse cx="27" cy="52" rx="6" ry="27" transform="rotate(-17 27 52)" fill="#5B2A86"/><circle cx="50" cy="15" r="10" fill="#3FA0DE"/><ellipse cx="46" cy="46" rx="11" ry="21" transform="rotate(-7 46 46)" fill="#3FA0DE"/><path d="M70 53 C82 50 84 40 94 27" fill="none" stroke="#5B2A86" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="60" cy="54" rx="12" ry="4.5" fill="#F39A2B"/><circle cx="62" cy="84" r="29" fill="#CE2470"/><circle cx="100" cy="104" r="9" fill="#E6DE48"/><g transform="translate(94 27)"><ellipse rx="4" ry="13" cy="-11" fill="#E0352B"/><ellipse rx="4" ry="13" cy="11" fill="#E0352B"/><ellipse rx="13" ry="4" cx="-11" fill="#F39A2B"/><ellipse rx="13" ry="4" cx="11" fill="#F39A2B"/><circle r="3" fill="#5B2A86"/></g></svg><span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:20px;line-height:1">Aide Mon<br>Handicap</span></div>
 <a class="retour" href="index.html">Retour au site</a>
+</div>
+<nav aria-label="Pages du magazine"><a href="#page-1">1. Page de garde</a> <a href="#page-2">2. Sommaire</a> <a href="#page-3">3. Édito</a> <a href="#page-4">4. En images</a> <a href="#page-5">5. Projets et chiffres</a> <a href="#page-6">6. En résumé</a></nav>
 </header>
 <div class="intro">
 <h1>« En mouvement », numéro 1</h1>
-<p style="font-size:18px;line-height:1.5;color:#3D3557">Le magazine trimestriel de l'association, en quatre pages. Les passages entre crochets restent à compléter.</p>
+<p style="font-size:18px;line-height:1.5;color:#3D3557">Le magazine trimestriel de l'association, en six pages. Les passages entre crochets restent à compléter.</p>
 </div>
 <main class="pile">
-<div class="cadre"><div class="feuille p1" role="group" aria-label="Page 1 : Couverture">
+<div class="cadre" id="page-1"><div class="feuille p1" role="group" aria-label="Page 1 : Page de garde">
 <div style="width: 794px; height: 1123px; box-sizing: border-box; background: #1F1638; display: flex; flex-direction: column; overflow: hidden">
 <div style="background: #FFFFFF; height: 84px; box-sizing: border-box; padding: 0 56px; display: flex; align-items: center; justify-content: space-between; flex: none">
 <div style="display: flex; align-items: center; gap: 12px">
@@ -57,8 +64,8 @@ a:focus-visible{outline:3px solid #5B2A86;outline-offset:3px}
 <div style="flex: 1; box-sizing: border-box; padding: 40px 56px 44px; display: flex; flex-direction: column; justify-content: space-between; color: #FFFFFF">
 <div style="display: flex; flex-direction: column; gap: 10px">
 <h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 92px; line-height: 0.95; letter-spacing: -0.03em; white-space: nowrap">En mouvement</h1>
-<p style="margin: 0; font-size: 20px; color: #E4DFF0">Numéro de lancement · <span style="color: #E6DE48; font-weight: 700">« Envie de partage »</span></p>
-<p style="margin: 8px 0 0; font-size: 18px; line-height: 1.45; max-width: 560px">Depuis 2010 à Cléon, nous aidons les personnes en situation de handicap moteur : matériel, démarches, sorties et loisirs.</p>
+<p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.15">Le magazine de l'association Aide Mon Handicap</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.45; max-width: 600px; color: #E4DFF0">Depuis 2010 à Cléon, nous aidons les personnes en situation de handicap moteur : matériel, démarches, sorties et loisirs. <span style="color: #E6DE48; font-weight: 700">« Envie de partage »</span></p>
 </div>
 <div style="border-top: 2px solid #E6DE48; padding-top: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #E6DE48">En images</span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px; line-height: 1.15">100 fauteuils roulants en route pour le Maroc</span></div>
@@ -68,10 +75,47 @@ a:focus-visible{outline:3px solid #5B2A86;outline-offset:3px}
 </div>
 </div>
 </div></div>
-<div class="cadre"><div class="feuille p2" role="group" aria-label="Page 2 : Édito et sommaire">
-<div style="width: 794px; height: 1123px; box-sizing: border-box; background: #FFFFFF; padding: 48px 56px; display: flex; flex-direction: column; gap: 36px">
+<div class="cadre" id="page-2"><div class="feuille p2" role="group" aria-label="Page 2 : Sommaire">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; background: #FFFFFF; padding: 48px 56px; display: flex; flex-direction: column; gap: 30px">
 <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; color: #4E4866; border-bottom: 2px solid #1F1638; padding-bottom: 10px">
 <span>En mouvement · N° 1 · Numéro de lancement</span><span>2</span>
+</div>
+<div style="display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 36px; flex: 1">
+<div style="display: flex; flex-direction: column">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #A81C5B">Dans ce numéro</span>
+<h1 style="margin: 8px 0 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; letter-spacing: -0.02em">Sommaire</h1>
+<a href="#page-3" style="display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 18px; align-items: start; padding: 20px 0; border-top: 1px solid #C9C4D6; text-decoration: none; color: #1F1638">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 60px; line-height: 0.9; color: #A81C5B">3</span>
+<span style="display: flex; flex-direction: column; gap: 5px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #A81C5B">Édito</span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.12">Montrer ce que nous faisons, et avec qui</span><span style="color: #3D3557">Le mot du président et l'association en bref.</span></span>
+</a>
+<a href="#page-4" style="display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 18px; align-items: start; padding: 20px 0; border-top: 1px solid #C9C4D6; text-decoration: none; color: #1F1638">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 60px; line-height: 0.9; color: #5B2A86">4</span>
+<span style="display: flex; flex-direction: column; gap: 5px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #5B2A86">En images</span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.12">Du parking de Cléon aux villages du Maroc</span><span style="color: #3D3557">Le container de matériel médical, la remise sur place, le week-end du Téléthon.</span></span>
+</a>
+<a href="#page-5" style="display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 18px; align-items: start; padding: 20px 0; border-top: 1px solid #C9C4D6; text-decoration: none; color: #1F1638">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 60px; line-height: 0.9; color: #1769AA">5</span>
+<span style="display: flex; flex-direction: column; gap: 5px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1769AA">Projets et financements</span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.12">Ce que vos soutiens ont rendu possible</span><span style="color: #3D3557">Nos projets, ceux qui les financent et nos chiffres.</span></span>
+</a>
+<a href="#page-6" style="display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 18px; align-items: start; padding: 20px 0; border-top: 1px solid #C9C4D6; text-decoration: none; color: #1F1638">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 60px; line-height: 0.9; color: #8A4F00">6</span>
+<span style="display: flex; flex-direction: column; gap: 5px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #8A4F00">En résumé</span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.12">L'essentiel, et la suite</span><span style="color: #3D3557">Ce qu'il faut retenir, nos projets à venir et comment nous aider.</span></span>
+</a>
+<div style="border-top: 1px solid #C9C4D6"></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<img src="img/maroc-oasis.jpg" alt="Le groupe découvre un bassin au milieu des palmiers, au coucher du soleil, au Maroc" style="width: 100%; height: 420px; object-fit: cover; object-position: 62% 50%; border-radius: 14px; display: block">
+<p style="font-size: 13px; color: #4E4866">Maroc, novembre 2023 : les bénévoles et les jeunes de Cléon avec les habitants.</p>
+<img src="img/buvette.jpg" alt="Cinq bénévoles souriants derrière la table de la buvette" style="width: 100%; height: 250px; object-fit: cover; object-position: 50% 35%; border-radius: 14px; display: block; margin-top: 10px">
+<p style="font-size: 13px; color: #4E4866">Cléon, décembre 2023 : la buvette du Téléthon.</p>
+</div>
+</div>
+<div style="font-size: 13px; color: #4E4866">Magazine trimestriel édité par l'association Aide Mon Handicap · RNA W763007181 · Directeur de la publication : Saïd Lghanjou</div>
+</div>
+</div></div>
+<div class="cadre" id="page-3"><div class="feuille p3" role="group" aria-label="Page 3 : Édito">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; background: #FFFFFF; padding: 48px 56px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; color: #4E4866; border-bottom: 2px solid #1F1638; padding-bottom: 10px">
+<span>En mouvement · N° 1 · Numéro de lancement</span><span>3</span>
 </div>
 <div style="display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 40px; flex: 1">
 <div style="display: flex; flex-direction: column; gap: 22px">
@@ -85,12 +129,7 @@ a:focus-visible{outline:3px solid #5B2A86;outline-offset:3px}
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #A81C5B">Sommaire</span>
-<div style="display: flex; gap: 14px; align-items: baseline; border-bottom: 1px solid #C9C4D6; padding-bottom: 12px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 30px; color: #1769AA; width: 26px">3</span><span style="font-weight: 700; line-height: 1.3">En images : du parking de Cléon au Maroc</span></div>
-<div style="display: flex; gap: 14px; align-items: baseline; border-bottom: 1px solid #C9C4D6; padding-bottom: 12px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 30px; color: #1769AA; width: 26px">4</span><span style="font-weight: 700; line-height: 1.3">Nos projets et leurs financements</span></div>
-<div style="display: flex; gap: 14px; align-items: baseline; border-bottom: 1px solid #C9C4D6; padding-bottom: 12px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 30px; color: #1769AA; width: 26px">4</span><span style="font-weight: 700; line-height: 1.3">Nos chiffres</span></div>
-</div>
+<img src="img/maroc-kasbah.jpg" alt="Le groupe de bénévoles et de jeunes pose dans la cour d'une maison au Maroc" style="width: 100%; height: 250px; object-fit: cover; border-radius: 14px; display: block">
 <div style="background: #1F1638; color: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
 <span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">L'association en bref</span>
 <p style="font-size: 15px; color: #E6DE48; font-weight: 700">« Envie de partage »</p>
@@ -101,13 +140,17 @@ a:focus-visible{outline:3px solid #5B2A86;outline-offset:3px}
 </div>
 </div>
 </div>
-<div style="font-size: 13px; color: #4E4866">Magazine trimestriel édité par l'association Aide Mon Handicap · RNA W763007181 · Directeur de la publication : Saïd Lghanjou</div>
+
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
+<img src="img/maroc-paysage.jpg" alt="Une palmeraie et un champ verdoyant sous un grand ciel bleu, au Maroc" style="width: 100%; height: 300px; object-fit: cover; border-radius: 14px; display: block">
+<figcaption style="font-size: 13px; color: #4E4866">Au Maroc, là où le matériel est remis, novembre 2023.</figcaption>
+</figure>
 </div>
 </div></div>
-<div class="cadre"><div class="feuille p3" role="group" aria-label="Page 3 : En images">
+<div class="cadre" id="page-4"><div class="feuille p4" role="group" aria-label="Page 4 : En images">
 <div style="width: 794px; height: 1123px; box-sizing: border-box; background: #FFFFFF; padding: 44px 56px; display: flex; flex-direction: column; gap: 20px">
 <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; color: #4E4866; border-bottom: 2px solid #1F1638; padding-bottom: 10px">
-<span>En mouvement · N° 1 · Numéro de lancement</span><span>3</span>
+<span>En mouvement · N° 1 · Numéro de lancement</span><span>4</span>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <span style="font-size: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #A81C5B">En images</span>
@@ -146,10 +189,10 @@ a:focus-visible{outline:3px solid #5B2A86;outline-offset:3px}
 </div>
 </div>
 </div></div>
-<div class="cadre"><div class="feuille p4" role="group" aria-label="Page 4 : Projets et chiffres">
+<div class="cadre" id="page-5"><div class="feuille p5" role="group" aria-label="Page 5 : Projets et chiffres">
 <div style="width: 794px; height: 1123px; box-sizing: border-box; background: #FFFFFF; padding: 48px 56px; display: flex; flex-direction: column; gap: 26px">
 <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; color: #4E4866; border-bottom: 2px solid #1F1638; padding-bottom: 10px">
-<span>En mouvement · N° 1 · Numéro de lancement</span><span>4</span>
+<span>En mouvement · N° 1 · Numéro de lancement</span><span>5</span>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <span style="font-size: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #A81C5B">Projets et financements</span>
@@ -187,8 +230,54 @@ a:focus-visible{outline:3px solid #5B2A86;outline-offset:3px}
 <p style="color: #3D3557">Ville de Cléon · Métropole Rouen Normandie · Département de la Seine-Maritime · CAF · L'APRE · Le Point Virgule · La Structure Jeune de Petit-Quevilly · Les Papillons Blancs · Le Sillage · les écoles et collèges qui nous accueillent.</p>
 </div>
 <div style="margin-top: auto; border-top: 2px solid #1F1638; padding-top: 14px; display: flex; justify-content: space-between; gap: 24px; font-size: 14px">
-<span><span style="font-weight: 700">Prochain numéro :</span> avril 2027</span>
+<span><span style="font-weight: 700">Page suivante :</span> l'essentiel, et la suite</span>
 <span>aidemonhandicap@live.fr · 07 62 71 54 97</span>
+</div>
+</div>
+</div></div>
+<div class="cadre" id="page-6"><div class="feuille p6" role="group" aria-label="Page 6 : En résumé">
+<div style="width: 794px; height: 1123px; box-sizing: border-box; background: #FFFFFF; padding: 48px 56px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; color: #4E4866; border-bottom: 2px solid #1F1638; padding-bottom: 10px">
+<span>En mouvement · N° 1 · Numéro de lancement</span><span>6</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #8A4F00">En résumé</span>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 42px; line-height: 1.02; letter-spacing: -0.02em">Ce qu'il faut retenir.</h1>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 16px; align-items: start">
+<span style="width: 54px; height: 54px; border-radius: 50%; background: #1769AA; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px">1</span>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.15">Une association de terrain, depuis 2010</span><p style="color: #3D3557">Des bénévoles, à Cléon, aux côtés des personnes en situation de handicap moteur : matériel, démarches administratives, sorties et loisirs.</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 16px; align-items: start">
+<span style="width: 54px; height: 54px; border-radius: 50%; background: #CE2470; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px">2</span>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.15">Du matériel qui arrive à destination</span><p style="color: #3D3557">100 fauteuils roulants, 500 béquilles et 100 cannes expédiés par container en 2023 ; quatre voyages solidaires au Maroc en 2026.</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 16px; align-items: start">
+<span style="width: 54px; height: 54px; border-radius: 50%; background: #5B2A86; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px">3</span>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.15">Des actions toute l'année, ici</span><p style="color: #3D3557">Sensibilisation dans les écoles et les collèges depuis 2011, présence en EHPAD, ateliers cuisine, Téléthon, soirées solidaires.</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 16px; align-items: start">
+<span style="width: 54px; height: 54px; border-radius: 50%; background: #8A4F00; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px">4</span>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.15">Des partenaires qui nous font confiance</span><p style="color: #3D3557">Ville de Cléon, Métropole Rouen Normandie, Département de la Seine-Maritime, CAF et un réseau d'associations.</p></div>
+</div>
+</div>
+<div style="background: #F1F5FB; border-radius: 16px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px">Et demain ?</span>
+<p style="color: #3D3557">[NOS PROJETS 2027 — 3 ou 4 lignes : les actions prévues, les besoins de matériel et de financement, les dates à retenir.]</p>
+</div>
+<div style="margin-top: auto; background: #1F1638; color: #FFFFFF; border-radius: 20px; padding: 26px 28px; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 28px; line-height: 1.05">Vous voulez nous aider ?</span>
+<p style="color: #E4DFF0">Adhérez, donnez un peu de temps ou faites un don, en argent ou en matériel médical en bon état.</p>
+<p style="font-size: 19px; font-weight: 700; color: #E6DE48">07 62 71 54 97 · aidemonhandicap@live.fr</p>
+<p style="font-size: 14px; color: #E4DFF0">6 rue Lucien Hainneville, 76410 Cléon · « Envie de partage »</p>
+</div>
+<img src="img/telethon-groupe.jpg" alt="Jeunes joueurs et adultes réunis autour d'une banderole du Téléthon dans un gymnase" style="width: 100%; height: 170px; object-fit: cover; border-radius: 14px; display: block">
+</div>
+<div style="border-top: 2px solid #1F1638; padding-top: 12px; display: flex; justify-content: space-between; gap: 24px; font-size: 14px">
+<span><span style="font-weight: 700">Prochain numéro :</span> avril 2027</span>
+<span>Merci de votre lecture.</span>
 </div>
 </div>
 </div></div>
