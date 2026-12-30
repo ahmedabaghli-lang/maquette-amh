@@ -67,6 +67,15 @@ h2.grand em{font-style:normal;color:var(--magenta)}
 .feuille-m{width:22px;height:22px;border-radius:70% 0 70% 0;flex:none;transform:rotate(10deg)}
 .filet{border:0;border-top:1px solid #C3C8D8;margin:0}
 
+.mot{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:center;margin-top:72px;background:var(--fond);border-radius:36px;padding:40px}
+.mot video{flex:0 1 270px;min-width:0;width:270px;aspect-ratio:480/848;border-radius:24px;background:#000;display:block;margin:0 auto}
+.mot .texte{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.mot blockquote{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(24px,2.6vw,34px);line-height:1.18}
+.valeurs{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.valeurs li{background:#fff;border-radius:999px;padding:8px 18px;font-weight:700}
+.signature{display:flex;align-items:center;gap:14px}
+.signature img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.presse{margin-top:32px;border-left:6px solid var(--jaune);padding:6px 0 6px 22px;display:flex;flex-direction:column;gap:6px}
 /* actions */
 .tete{display:flex;flex-wrap:wrap;gap:16px 64px;align-items:flex-end;margin-bottom:48px}
 .tete>*{flex:1 1 380px;min-width:0}
@@ -143,6 +152,7 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
   .bloc{padding-top:64px;padding-bottom:64px}
   .repere{border-left:0;padding:14px 0}
   .galerie{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}
+  .mot{padding:24px}
   .aide{grid-template-columns:auto minmax(0,1fr)}
   .aide p,.aide a{grid-column:2}
 }
@@ -227,6 +237,18 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
 <div><h3><span class="feuille-m" style="background:var(--magenta)" aria-hidden="true"></span>Des démarches</h3><p class="gris">Un coup de main pour les dossiers et les démarches administratives.</p></div>
 <div><h3><span class="feuille-m" style="background:var(--orange)" aria-hidden="true"></span>Des sorties</h3><p class="gris">Sorties, loisirs et moments partagés, pour rompre l'isolement.</p></div>
 </div>
+<div class="mot">
+<video controls preload="none" playsinline poster="img/president-video.jpg" aria-label="Vidéo sous-titrée : Saïd Lghanjou, président, présente l'association en une minute">
+<source src="video/president.mp4" type="video/mp4">
+</video>
+<div class="texte">
+<p style="font-weight:700;color:var(--magenta-f)">Le mot du président · vidéo d'une minute</p>
+<blockquote>« Aide Mon Handicap œuvre pour les personnes en situation de handicap. »</blockquote>
+<p class="gris">L'association organise des rencontres sportives, participe activement aux manifestations culturelles et achemine du matériel médical auprès des plus démunis.</p>
+<ul class="valeurs" aria-label="Nos valeurs"><li>Conseil</li><li>Soutien</li><li>Aide</li><li>Des bénévoles engagés</li></ul>
+<div class="signature"><img src="img/president.jpg" alt=""><p><strong>Saïd Lghanjou</strong><br><span class="gris">Président d'Aide Mon Handicap</span></p></div>
+</div>
+</div>
 </section>
 
 <div class="c"><hr class="filet"></div>
@@ -238,28 +260,28 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
 </div>
 <div class="actions">
 <article class="action">
-<div class="vignette" style="background:#DDEEFA"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="9" width="32" height="22" rx="3"/><path d="M14 17h14M14 23h9M24 31v5M18 42l6-6 6 6"/><circle cx="38" cy="10" r="5" fill="#3FA0DE" stroke="none"/></svg><span>Photo à venir</span></div>
-<p class="quand" style="color:var(--bleu-f)">Depuis 2011 · plusieurs fois par an</p>
-<h3>Sensibiliser dans les écoles et les collèges</h3>
-<p class="gris">Nous allons à la rencontre des élèves pour parler du handicap, simplement, et changer les regards.</p>
-</article>
-<article class="action">
-<div class="vignette" style="background:#F9DDE9"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 12h20a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H18l-7 6v-6H8a4 4 0 0 1-4-4v-8a4 4 0 0 1 4-4z"/><path d="M36 20h4a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-2v5l-6-5h-6"/><path d="M18 24s-5-3-5-6.500a2.700 2.700 0 0 1 5-1.500 2.700 2.700 0 0 1 5 1.500C23 21 18 24 18 24z" fill="#CE2470" stroke="none"/></svg><span>Photo à venir</span></div>
-<p class="quand" style="color:var(--magenta-f)">Plusieurs fois par an</p>
-<h3>Être présents auprès des aînés en EHPAD</h3>
-<p class="gris">Des temps d'échange et d'animation avec les résidents des établissements du territoire.</p>
-</article>
-<article class="action">
-<div class="vignette" style="background:#FCEBD3"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24h36a18 18 0 0 1-36 0z"/><path d="M8 24a16 6 0 0 1 32 0" fill="#F39A2B" stroke="none"/><path d="M30 22L41 8M16 6c-2 2 2 4 0 6M23 5c-2 2 2 4 0 6M14 42h20"/></svg><span>Photo à venir</span></div>
-<p class="quand" style="color:#8A4F00">Plusieurs fois par an</p>
-<h3>Cuisiner ensemble</h3>
-<p class="gris">Des ateliers cuisine ouverts à tous, pour partager un savoir-faire et un repas.</p>
-</article>
-<article class="action">
 <div class="vignette"><img src="img/maroc-remise.jpg" alt="Des bénévoles et des habitants posent devant une mairie au Maroc, autour du matériel remis"></div>
 <p class="quand" style="color:var(--violet)">4 voyages en 2026</p>
-<h3>Acheminer du matériel médical au Maroc</h3>
-<p class="gris">Fauteuils roulants et lits médicalisés remis sur place, avec des jeunes de Cléon et de Saint-Aubin-lès-Elbeuf.</p>
+<h3>Acheminer du matériel médical</h3>
+<p class="gris">Fauteuils roulants, lits et béquilles remis sur place au Maroc, auprès des plus démunis, avec des jeunes de Cléon et de Saint-Aubin-lès-Elbeuf.</p>
+</article>
+<article class="action">
+<div class="vignette"><img src="img/telethon-equipes.jpg" alt="Plusieurs équipes de jeunes footballeurs posent dans un gymnase devant une banderole du Téléthon" loading="lazy"></div>
+<p class="quand" style="color:var(--bleu-f)">Chaque année</p>
+<h3>Organiser des rencontres sportives</h3>
+<p class="gris">Tournois solidaires, parcours en fauteuil roulant, week-end du Téléthon : le sport pour se rencontrer et changer les regards.</p>
+</article>
+<article class="action">
+<div class="vignette"><img src="img/buvette.jpg" alt="Cinq bénévoles souriants derrière la table de la buvette" loading="lazy" style="object-position:50% 35%"></div>
+<p class="quand" style="color:#8A4F00">Plusieurs fois par an</p>
+<h3>Partager des moments ensemble</h3>
+<p class="gris">Ateliers cuisine, repas caritatifs, soirées et manifestations culturelles, ouverts à tous.</p>
+</article>
+<article class="action">
+<div class="vignette" style="background:#DDEEFA"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="9" width="32" height="22" rx="3"/><path d="M14 17h14M14 23h9M24 31v5M18 42l6-6 6 6"/><circle cx="38" cy="10" r="5" fill="#3FA0DE" stroke="none"/></svg><span>Photo à venir</span></div>
+<p class="quand" style="color:var(--magenta-f)">Depuis 2011</p>
+<h3>Sensibiliser, des écoles aux EHPAD</h3>
+<p class="gris">Interventions dans les écoles et les collèges, temps d'échange en EHPAD, conférences : parler du handicap, simplement.</p>
 </article>
 </div>
 </section>
@@ -276,13 +298,13 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
 <figure><img src="img/maroc-kasbah.jpg" alt="Le groupe de bénévoles et de jeunes pose dans la cour d'une maison au Maroc" loading="lazy"><figcaption><p class="date" style="color:var(--violet)">Novembre 2023</p><h3>Sur place, au Maroc</h3><p class="gris" style="margin-top:8px">Bénévoles et jeunes de Cléon remettent le matériel et rencontrent les habitants.</p></figcaption></figure>
 <figure><img src="img/telethon.jpg" alt="De jeunes footballeurs tiennent une banderole du Téléthon dans un gymnase, aux côtés de deux adultes" loading="lazy"><figcaption><p class="date" style="color:var(--bleu-f)">Décembre 2023</p><h3>Un week-end pour le Téléthon</h3><p class="gris" style="margin-top:8px">Tournoi de football, yoga sur chaise et parcours en fauteuil roulant au Parc des sports de Cléon.</p></figcaption></figure>
 </div>
-<p class="gris" style="margin-top:32px"><strong style="color:var(--encre)">Et aussi :</strong> conférence de Claude Pinault à Cléon (2024) · repas caritatif du 26 avril 2025 · dîner-spectacle du 25 avril 2026.</p>
+<div class="presse"><p style="font-weight:700">La presse en parle</p><p class="gris">Le Journal d'Elbeuf a consacré un article à la conférence-témoignage de Claude Pinault, auteur du livre « Le syndrome du bocal », invité de l'association à Cléon en mars 2024.</p></div>
+<p class="gris" style="margin-top:24px"><strong style="color:var(--encre)">Et aussi :</strong> repas caritatif du 26 avril 2025 · dîner-spectacle du 25 avril 2026.</p>
 <div class="galerie">
-<div class="large"><img src="img/telethon-equipes.jpg" alt="Plusieurs équipes de jeunes footballeurs posent dans un gymnase devant une banderole du Téléthon" loading="lazy"></div>
-<div><img src="img/buvette.jpg" alt="Cinq bénévoles souriants derrière la table de la buvette" loading="lazy"></div>
+<div class="large"><img src="img/telethon-groupe.jpg" alt="Jeunes joueurs et adultes réunis autour d'une banderole du Téléthon dans un gymnase" loading="lazy"></div>
 <div><img src="img/maroc-oasis.jpg" alt="Le groupe découvre un bassin au milieu des palmiers, au coucher du soleil, au Maroc" loading="lazy"></div>
 <div><img src="img/maroc-reunion.jpg" alt="Bénévoles, jeunes et habitants réunis autour d'une table où sont posés des jeux éducatifs" loading="lazy"></div>
-<div><img src="img/fauteuils.jpg" alt="Fauteuils roulants et déambulateurs rassemblés avant leur distribution" loading="lazy"></div>
+<div class="large"><img src="img/fauteuils.jpg" alt="Fauteuils roulants et déambulateurs rassemblés avant leur distribution" loading="lazy"></div>
 <div class="large"><img src="img/maroc-paysage.jpg" alt="Une palmeraie et un champ verdoyant sous un grand ciel bleu, au Maroc" loading="lazy"></div>
 </div>
 </section>
@@ -322,7 +344,7 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
 <h2 class="grand" style="max-width:720px;margin-bottom:40px">Trois façons de nous aider, dès aujourd'hui.</h2>
 <div class="aide"><span class="rond" style="background:#BFDDF4"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="3.500"/><path d="M3 20c0-4 3-6 7-6 1.500 0 2.800.3 4 .9M18 14v6M15 17h6"/></svg></span><h3>Adhérer</h3><p>Rejoignez l'association et participez à nos activités toute l'année.</p><a href="#ecrire">Devenir adhérent</a></div>
 <div class="aide"><span class="rond" style="background:#FAD7A8"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/></svg></span><h3>Donner du temps</h3><p>Une heure ou une journée : chaque bénévole compte, sur nos actions comme en coulisses.</p><a href="#ecrire">Devenir bénévole</a></div>
-<div class="aide" style="border-bottom:1px solid #C3C8D8"><span class="rond" style="background:#F2B8D2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.400-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></svg></span><h3>Faire un don</h3><p>Argent ou matériel médical en bon état : votre don repart directement sur le terrain.</p><a href="#ecrire">Proposer un don</a></div>
+<div class="aide" style="border-bottom:1px solid #C3C8D8"><span class="rond" style="background:#F2B8D2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.400-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></svg></span><h3>Faire un don</h3><p>Argent ou matériel médical en bon état : votre don repart directement sur le terrain. Collecte en ligne « Un fauteuil pour tous » sur HelloAsso.</p><a href="#ecrire">Proposer un don</a></div>
 </section>
 
 <section id="ecrire" class="ecrire">
@@ -356,7 +378,7 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
 <div class="cols">
 <div><h2>Venez nous rencontrer</h2><p>Siège : 6 rue Lucien Hainneville<br>76410 Cléon</p><p>Permanences : Maison des associations, Parc des sports · [JOURS ET HORAIRES]</p></div>
 <div><h3>Nous joindre</h3><p>07 62 71 54 97</p><p>aidemonhandicap@live.fr</p><a href="#ecrire">Nous écrire</a></div>
-<div><h3>Nous suivre</h3><a href="https://www.facebook.com/profile.php?id=100068530974709">Facebook</a><p>Instagram · [À VENIR]</p><p>TikTok · [À VENIR]</p></div>
+<div><h3>Nous suivre</h3><a href="https://www.facebook.com/profile.php?id=100068530974709">Facebook</a><p>Instagram · Aide mon handicap</p><p>HelloAsso · Aide mon handicap</p><p>TikTok · [À VENIR]</p></div>
 </div>
 <div class="bas"><span>Association Aide Mon Handicap · loi 1901 · RNA W763007181</span><span>Mentions légales · Données personnelles · Site réalisé par CAP·OS</span></div>
 </div>
