@@ -108,6 +108,10 @@ h2.grand em{font-style:normal;color:var(--magenta)}
 .inscription{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
 label{font-size:16px;font-weight:700}
 
+body:not(.mag-ok) .mag-on{display:none!important}
+body.mag-ok .mag-off{display:none!important}
+.pastille{display:inline-flex;align-items:center;min-height:52px;padding:13px 26px;border-radius:999px;font-weight:700;background:var(--jaune);color:var(--encre)}
+.couv .ruban{position:absolute;top:22px;right:-52px;transform:rotate(38deg);background:var(--jaune);color:var(--encre);font-weight:700;font-size:16px;padding:6px 60px;z-index:2}
 /* partenaires */
 .parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px 56px}
 .parts h3{font-size:27px;margin-bottom:16px}
@@ -159,6 +163,7 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
+<!-- Pour activer le magazine : remplacer <body> par <body class="mag-ok"> -->
 <body>
 <div class="bandeau">Maquette de travail · décembre 2026 · site non publié</div>
 
@@ -189,7 +194,8 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
 <p class="chapo">Matériel, démarches administratives, sorties et loisirs : Aide Mon Handicap accompagne les personnes en situation de handicap moteur et leurs proches, à Cléon et dans tout le département.</p>
 <div class="boutons">
 <a class="btn plein" href="#actions">Découvrir nos actions</a>
-<a class="btn contour" href="magazine.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.500-5-2-8-1.500v13c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500v-13C17 4 14 4.500 12 6z"/><path d="M12 6v13"/></svg>Lire le magazine</a>
+<a class="btn contour mag-on" href="magazine.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.500-5-2-8-1.500v13c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500v-13C17 4 14 4.500 12 6z"/><path d="M12 6v13"/></svg>Lire le magazine</a>
+<a class="btn contour mag-off" href="#magazine"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.500-5-2-8-1.500v13c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500v-13C17 4 14 4.500 12 6z"/><path d="M12 6v13"/></svg>Le magazine · à venir</a>
 </div>
 </div>
 <svg class="dessin" viewBox="0 0 560 460" role="img" aria-label="Illustration : une personne en fauteuil roulant tient un moulin à vent, entourée de feuillages colorés">
@@ -219,7 +225,6 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
 <div class="repere"><div class="haut"><span class="rond" style="background:#BFDDF4"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><b>2010</b></div><span>Année de création de l'association</span></div>
 <div class="repere"><div class="haut"><span class="rond" style="background:#FAD7A8"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c3 3 3 14 0 17M12 3.500c-3 3-3 14 0 17"/></svg></span><b>4</b></div><span>Voyages humanitaires au Maroc en 2026</span></div>
 <div class="repere"><div class="haut"><span class="rond" style="background:#F2B8D2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.500"/><path d="M12 9v5h5l2 5M9.500 11.500a5.500 5.500 0 1 0 6 8"/></svg></span><b>100</b></div><span>Fauteuils roulants expédiés par container en 2023</span></div>
-<div class="repere"><div class="haut"><span class="rond" style="background:#F3EE9A"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3.500 2.700-5.500 6-5.500s6 2 6 5.500M16 5.500a3 3 0 0 1 0 5.500M17.500 14c2.200.6 3.500 2.300 3.500 5"/></svg></span><b class="petit">[NOMBRE]</b></div><span>Adhérents accompagnés cette année</span></div>
 </div>
 </section>
 
@@ -312,6 +317,7 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
 <section id="magazine" class="mag">
 <div class="c bloc">
 <a class="couv" href="magazine.html" aria-label="Ouvrir le magazine En mouvement, numéro 1">
+<span class="ruban mag-off">À venir</span>
 <span style="font-weight:700;font-size:18px">Aide Mon Handicap</span>
 <span style="font-weight:700;font-size:18px;color:var(--jaune)">N° 1 · Hiver 2027</span>
 <span class="t">En<br>mouvement</span>
@@ -319,10 +325,12 @@ footer .bas{border-top:1px solid #4E4866;margin-top:48px;padding-top:24px;displa
 <span style="margin-top:auto;font-size:17px;position:relative">Le magazine trimestriel de l'association</span>
 </a>
 <div class="texte">
-<p style="font-weight:700;color:var(--magenta-f)">Nouveau · tous les trois mois</p>
+<p class="mag-on" style="font-weight:700;color:var(--magenta-f)">Nouveau · tous les trois mois</p>
+<p class="mag-off" style="font-weight:700;color:var(--magenta-f)">À venir · premier numéro en janvier 2027</p>
 <h2 class="grand">« En mouvement », le magazine qui raconte ce que nous faisons.</h2>
 <p class="gris" style="max-width:600px">Les actions du trimestre, les projets financés, les chiffres et les visages de l'association. À lire ici, et à recevoir par e-mail.</p>
-<div class="boutons"><a class="btn rose" href="magazine.html">Lire le numéro 1</a></div>
+<p class="gris mag-off">Laissez votre e-mail pour être prévenu de la sortie du premier numéro.</p>
+<div class="boutons"><a class="btn rose mag-on" href="magazine.html">Lire le numéro 1</a><span class="pastille mag-off">Numéro 1 à venir · janvier 2027</span></div>
 <div class="inscription">
 <div style="flex:1 1 280px;max-width:460px;display:flex;flex-direction:column;gap:6px"><label for="mail-mag">Votre adresse e-mail</label><input class="champ" id="mail-mag" type="email" placeholder="prenom.nom@exemple.fr" autocomplete="email"></div>
 <button class="btn plein" type="button" id="btn-mag">Recevoir le magazine</button>
@@ -392,6 +400,7 @@ document.getElementById('form-contact').addEventListener('submit', function (e) 
   r.style.color = '#1769AA';
   r.textContent = 'Maquette : le message n\u2019est pas encore envoyé. L\u2019envoi sera branché à la mise en ligne.';
 });
+if (!document.body.classList.contains('mag-ok')) { var cv = document.querySelector('.couv'); cv.removeAttribute('href'); cv.setAttribute('aria-label', 'Magazine En mouvement, numéro 1, à venir'); }
 document.getElementById('btn-mag').addEventListener('click', function () {
   document.getElementById('retour-mag').textContent = 'Maquette : l\u2019inscription n\u2019est pas encore enregistrée.';
 });
